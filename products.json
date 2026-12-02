@@ -1,0 +1,86 @@
+[
+  {
+    "image": "assets/vip-cream.jpg",
+    "name": "VIP Cream & Gold Majlis",
+    "description": "A welcoming VIP seating suite with plush ivory upholstery, warm gold detailing and a coordinated central table. Designed to bring a composed, luxurious feel to family gatherings and guest spaces.",
+    "category": "VIP Majlis"
+  },
+  {
+    "image": "assets/ice-blue.jpg",
+    "name": "Ice-Blue Contemporary Majlis",
+    "description": "A fresh contemporary seating arrangement in soft ice-blue tones, paired with structured cushions and coordinated geometric tables for a bright, modern interior.",
+    "category": "Modern Majlis"
+  },
+  {
+    "image": "assets/silver-modern.jpg",
+    "name": "Silver Aluminum Frame Majlis",
+    "description": "A spacious light-grey seating design with silver-toned trim and geometric nesting tables. Its clean lines and cool palette suit modern living rooms and reception spaces.",
+    "category": "Modern Majlis"
+  },
+  {
+    "image": "assets/dark-wood.jpg",
+    "name": "Classic Dark-Wood Frame Majlis",
+    "description": "Ivory seating framed by rich dark wood accents and a matching low coffee table. A timeless combination that balances warmth, comfort and understated elegance.",
+    "category": "Classic Majlis"
+  },
+  {
+    "image": "assets/blue-grey.jpg",
+    "name": "Blue-Grey Geometric Majlis",
+    "description": "Patterned blue-grey upholstery paired with reflective geometric tables creates a distinctive statement while keeping the room inviting and comfortable.",
+    "category": "Modern Majlis"
+  },
+  {
+    "image": "assets/heritage-red.jpg",
+    "name": "Bedawi Heritage Crimson Majlis",
+    "description": "A heritage-inspired design featuring rich crimson, terracotta and cream geometric patterns. A bold expression of traditional character for a memorable reception room.",
+    "category": "Traditional Majlis"
+  },
+  {
+    "image": "assets/champagne-gold.jpg",
+    "name": "Champagne Gold Frame Majlis",
+    "description": "An elegant champagne-gold and cream seating arrangement with glass-topped coffee table styling and coordinated side tables. A refined choice for a sophisticated lounge.",
+    "category": "VIP Majlis"
+  },
+  {
+    "image": "assets/carved-vip.jpg",
+    "name": "Carved-Frame VIP Majlis",
+    "description": "Warm decorative framing, soft neutral seating and a coordinated table create a rich, welcoming atmosphere with a distinctive Arabian character.",
+    "category": "VIP Majlis"
+  },
+  {
+    "image": "assets/gold-sand.jpg",
+    "name": "Gold & Sand Luxury Majlis",
+    "description": "Soft sand-toned upholstery meets ornate gold geometric accents in a balanced composition designed to elevate a family lounge or guest reception area.",
+    "category": "Classic Majlis"
+  },
+  {
+    "image": "assets/gold-midnight.jpg",
+    "name": "Gold & Midnight Statement Majlis",
+    "description": "A dramatic combination of golden upholstery details and deep contrasting accents, designed for customers who want a bold, memorable majlis interior.",
+    "category": "Royal Collection"
+  },
+  {
+    "image": "assets/taupe-mejlis.jpg",
+    "name": "Modern Taupe Majlis",
+    "description": "A calm taupe palette and coordinated table styling bring a contemporary, versatile look to the living room while keeping comfort at the centre.",
+    "category": "Modern Majlis"
+  },
+  {
+    "image": "assets/office-reception.jpg",
+    "name": "Executive Office Reception Suite",
+    "description": "A coordinated neutral-toned reception arrangement with comfortable sofas and an accent chair, created to make clients and visitors feel welcome.",
+    "category": "Office & Reception"
+  },
+  {
+    "image": "assets/office-sofa.jpg",
+    "name": "Three-Seater Sofa & Armchair",
+    "description": "A refined sofa-and-armchair pairing with soft neutral upholstery and a tailored profile for executive offices, waiting areas and guest lounges.",
+    "category": "Office & Reception"
+  },
+  {
+    "image": "assets/classic-ivory.jpg",
+    "name": "Ivory Damask Corner Majlis",
+    "description": "Elegant light upholstery with a subtle damask character and generous corner seating. A graceful option for bright interiors and relaxed everyday hosting.",
+    "category": "Classic Majlis"
+  }
+]
